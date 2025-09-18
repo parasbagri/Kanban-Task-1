@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Kanban Board</h1>
+    <form id="task-form" autocomplete="off" class="task-form">
+      <input id="task-title" name="title" type="text" placeholder="Task title" required>
+      <input id="task-desc" name="description" type="text" placeholder="Description (optional)">
+      <select id="task-column" name="column">
+        <option value="todo">To Do</option>
+        <option value="inprogress">In Progress</option>
+        <option value="done">Done</option>
+      </select>
+      <button type="submit">Add</button> 
+    </form>
+  </header>
+
+  <main>
+    <div id="board" class="board" aria-live="polite"></div>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
